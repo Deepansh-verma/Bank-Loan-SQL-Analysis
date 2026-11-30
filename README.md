@@ -1,10 +1,10 @@
 # Bank Loan SQL Analysis Project
 
-# Project Overview
+ Project Overview
 
   This project contains a Bank Loan Database and 80+ SQL queries for analyzing loan applications, customer profiles, risk categories, loan performance, and business KPIs.
 
-# Database Features
+ Database Features
   Loan Management System
   Customer Information
   Credit Score Analysis
@@ -12,7 +12,7 @@
   Payment Tracking
   KPI Analysis
 
-# SQL Concepts Used
+ SQL Concepts Used
   SELECT Statements
   WHERE Clause
   ORDER BY
@@ -23,7 +23,7 @@
   Subqueries
   Date Functions
 
-# Key Analysis
+ Key Analysis
   Loan Approval Rate
   Loan Rejection Rate
   Risk Categorization
@@ -31,7 +31,7 @@
   Overdue Loan Tracking
   Top Customers Analysis
 
-# Tools Used
+ Tools Used
   MySQL
   SQL
 
