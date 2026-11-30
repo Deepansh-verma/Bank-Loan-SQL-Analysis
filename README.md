@@ -7,7 +7,9 @@
  Database Features
   
   Loan Management System
+  
   Customer Information
+  
   Credit Score Analysis
   Risk Classification
   Payment Tracking
